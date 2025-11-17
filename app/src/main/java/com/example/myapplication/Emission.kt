@@ -64,7 +64,7 @@ class EmissionCalculator {
             
             Природний газ = ${"%.2f".format(results.ktvGas)} г/Гдж
             
-            Валові викиди шкідливих речовин при спалюванні природного газу = ${"%.2f".format(results.etvGas)} т
+            Валові викиди шкідливих речовин при спалювані природного газу = ${"%.2f".format(results.etvGas)} т
         """.trimIndent()
     }
 }
